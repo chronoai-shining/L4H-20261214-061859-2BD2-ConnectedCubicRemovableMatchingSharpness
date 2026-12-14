@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For the first order four, each edge of the complete graph can be avoided by a perfect matching of size two.",
+      "clause": "source-claim",
+      "conclusion": "The greatest size has both an attaining matching and an upper bound, and the specified ceiling is exact.",
+      "definitions": "IsGreatest is applied to the set of sizes of removable matchings avoiding the specified edge.",
+      "dependencies": "Mathlib IsGreatest compares natural sizes, while deletion on the same finite vertex type preserves the spanning condition.",
+      "hypotheses": "The existential graph is simple, cubic and connected. No choice of a different graph is allowed after specifying the edge.",
+      "nonvacuity": "The source constructs larger connected examples from subdivided cubic pieces joined along a tree.",
+      "quantifiers": "For each even order from four onward, a single graph must witness the maximum for all choices of its prescribed edge.",
+      "scope_and_credit": "Chu and Fujita state precisely the all-edges sharpness in Proposition 2.1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f8fe091a7dabf3168c64deb7f384ec514b7bb0596f1351255b5849df269bfc39",
+  "repository": "lean4human/L4H-20261214-061859-2BD2-ConnectedCubicRemovableMatchingSharpness",
+  "reviewer_operation": "site-review-1taRRoQ3H3ZmPZDT0Dnk4IxyF8_cDNbvrjZO8nlXKCc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each even order from four onward, a single graph must witness the maximum for all choices of its prescribed edge. IsGreatest is applied to the set of sizes of removable matchings avoiding the specified edge. The existential graph is simple, cubic and connected. No choice of a different graph is allowed after specifying the edge. The greatest size has both an attaining matching and an upper bound, and the specified ceiling is exact. For the first order four, each edge of the complete graph can be avoided by a perfect matching of size two. The source constructs larger connected examples from subdivided cubic pieces joined along a tree.",
+  "source_digest": "99e57ed841a56f387f29845d365c5a4a810733c897f5eaeeec45a016660b897e",
+  "target_id": "proposition"
+}
